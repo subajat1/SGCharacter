@@ -1,0 +1,23 @@
+﻿{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "1.0",
+	"FriendlyName": "SGCharacter",
+	"Description": "Subajat's Game Character module",
+	"Category": "Other",
+	"CreatedBy": "subajat1",
+	"CreatedByURL": "",
+	"DocsURL": "",
+	"MarketplaceURL": "",
+	"CanContainContent": true,
+	"IsBetaVersion": true,
+	"IsExperimentalVersion": false,
+	"Installed": false,
+	"Modules": [
+		{
+			"Name": "SGCharacter",
+			"Type": "Runtime",
+			"LoadingPhase": "Default"
+		}
+	]
+}
